@@ -9,6 +9,14 @@ Battery Hog is a small, fast menu-bar + window app for Apple Silicon Macs. It sh
 
 No Electron and no runtime dependencies: the monitor, menu-bar app, and optional Agent Mode helper are native Swift. The interface is a bundled HTML/CSS dashboard hosted by WebKit, with Sparkle included for signed, opt-in software updates.
 
+## Demo
+
+<!-- Add the GitHub-hosted demo video here. -->
+
+Battery Hog is free and open source. It helps Mac users find likely causes of battery drain with live power readings, app activity, charge history, and sleep diagnostics. GitHub recorded **500+ installer downloads** across published releases as of November 29, 2026. [Release download counts](https://api.github.com/repos/luke-fairbanks/BatteryHog/releases)
+
+See the [development log](DEVELOPMENT.md) for the project's feature history.
+
 ## Download
 
 **[⬇︎ Download the latest .dmg →](https://github.com/luke-fairbanks/BatteryHog/releases/latest)** — open it and drag **Battery Hog** to Applications. Builds are signed and notarized, so it opens like any other app. Direct-download installs can check for signed updates in the app; periodic checks are off until you opt in. (Prefer to build it yourself? See [Install](#install).)
@@ -144,4 +152,4 @@ Sparkle is included under its permissive license, bundled in the app as `Sparkle
 
 ## License
 
-[MIT](LICENSE) © Luke Fairbanks
+[MIT](LICENSE) © [Luke Fairbanks](https://github.com/luke-fairbanks)
