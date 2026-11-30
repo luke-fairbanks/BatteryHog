@@ -11,7 +11,7 @@ No Electron and no runtime dependencies: the monitor, menu-bar app, and optional
 
 ## Demo
 
-<!-- Add the GitHub-hosted demo video here. -->
+https://github.com/user-attachments/assets/9b596986-7441-40bb-843c-0bf20b68050d
 
 Battery Hog is free and open source. It helps Mac users find likely causes of battery drain with live power readings, app activity, charge history, and sleep diagnostics. GitHub recorded **500+ installer downloads** across published releases as of November 29, 2026. [Release download counts](https://api.github.com/repos/luke-fairbanks/BatteryHog/releases)
 
